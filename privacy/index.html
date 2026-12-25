@@ -75,13 +75,13 @@ td{padding:10px 14px;border:1px solid var(--border);color:var(--text)}
 
 <div class="hero">
   <h1>Privacy Policy</h1>
-  <p>Last updated: December 22, 2026</p>
+  <p>Last updated: December 25, 2026</p>
 </div>
 
 <div class="content">
 
 <h2>1. Introduction</h2>
-<p>This Privacy Policy applies to <strong>Avalon Concierge</strong>, a brand operated by <strong>Zentrust LLC</strong>, a Florida limited liability company doing business as Avalon Concierge ("Avalon Concierge," "we," "us," or "our"). We operate an AI-powered concierge platform that helps couples explore wedding venues, ask questions, and schedule tours. This Privacy Policy explains how we collect, use, share, and protect your personal information when you interact with our chatbot, dashboard, or any part of our Service.</p>
+<p>This Privacy Policy applies to <strong>Avalon Concierge</strong>, a brand operated by <strong>Zentrust LLC</strong>, a Florida limited liability company doing business as Avalon Concierge ("Avalon Concierge," "we," "us," or "our"). We operate an AI-powered concierge platform that helps couples explore wedding venues, ask questions, and schedule tours. This Privacy Policy explains how we collect, use, share, and protect your personal information when you interact with our chatbot, AI phone assistant, dashboard, mobile app, or any part of our Service.</p>
 <p>We are committed to protecting your privacy and handling your data with transparency and care.</p>
 
 <h2>2. Information We Collect</h2>
@@ -95,11 +95,13 @@ td{padding:10px 14px;border:1px solid var(--border);color:var(--text)}
     <tr><td><strong>Event Details</strong></td><td>Wedding date, estimated guest count, budget range</td><td>Venue matching and lead qualification</td></tr>
     <tr><td><strong>Tour Information</strong></td><td>Preferred tour date and time</td><td>Calendar booking and reminders</td></tr>
     <tr><td><strong>Conversation Data</strong></td><td>Messages exchanged with the chatbot</td><td>Providing accurate responses, improving service quality</td></tr>
+    <tr><td><strong>Phone Calls</strong></td><td>Call recording, transcript, summary, caller phone number, and details you give on the call</td><td>Answering questions, booking tours, and passing your request to the venue</td></tr>
     <tr><td><strong>Session Data</strong></td><td>Session ID, timestamps, interaction status</td><td>Maintaining conversation continuity</td></tr>
     <tr><td><strong>Opt-in Preferences</strong></td><td>Email follow-up consent, SMS consent, vendor recommendation consent</td><td>Respecting your communication preferences</td></tr>
     <tr><td><strong>Mobile Information</strong></td><td>Phone number, SMS opt-in timestamp, opt-out status</td><td>Sending transactional SMS messages (only if you opt in)</td></tr>
     <tr><td><strong>Payment Information</strong></td><td>Payment confirmation, deposit amount (card data handled by Stripe)</td><td>Processing tour or event deposits</td></tr>
     <tr><td><strong>Dashboard Access</strong></td><td>Email, password (hashed), role</td><td>Authenticated access to venue analytics</td></tr>
+    <tr><td><strong>Mobile App (venue staff)</strong></td><td>Alert address for the staff member's phone, if alerts are turned on</td><td>Sending new lead and call alerts</td></tr>
   </tbody>
 </table>
 
@@ -107,6 +109,7 @@ td{padding:10px 14px;border:1px solid var(--border);color:var(--text)}
 <p>Information is collected through:</p>
 <ul>
   <li><strong>Direct input</strong> — information you type into the chatbot (name, email, phone, dates)</li>
+  <li><strong>Phone calls</strong> — information you give when you call a venue's Avalon phone line, which is answered by an AI assistant and recorded</li>
   <li><strong>Contact cards</strong> — structured input forms within the chat widget</li>
   <li><strong>Opt-in buttons</strong> — explicit consent buttons for email follow-up communications, SMS reminders, and vendor recommendations</li>
   <li><strong>Payment forms</strong> — hosted by Stripe for deposit collection (Avalon Concierge never sees or stores your card number)</li>
@@ -141,12 +144,26 @@ td{padding:10px 14px;border:1px solid var(--border);color:var(--text)}
 <p><strong>For help,</strong> reply HELP or INFO to any message, or email <a href="mailto:support@avalonconcierge.ai">support@avalonconcierge.ai</a>.</p>
 <p>Message and data rates may apply per your mobile carrier. Avalon Concierge does not charge any fee for SMS messages. See our <a href="https://avalonconcierge.ai/sms-terms">SMS Terms &amp; Conditions</a> for full details.</p>
 
+<h3 id="phone-calls">Phone calls</h3>
+<p>Some venues use an Avalon phone line. Those calls are answered by an AI assistant, which says at the start that it is an AI and that the call is recorded. If you do not want to be recorded, please hang up and contact the venue another way.</p>
+<p>We keep the recording, a written transcript, a short summary, your phone number, and the details you give, such as your name, email, and wedding plans. We use them to answer you, book your tour, and pass your request to the venue. We share them with that venue and with the providers that run the call (Retell AI and Twilio). You can ask us to delete a call at <a href="mailto:support@avalonconcierge.ai">support@avalonconcierge.ai</a>.</p>
+
+<h3 id="mobile-app">Mobile app for venue staff</h3>
+<p>Venue staff may use the Avalon Concierge iPhone app, when it is available, with the same login as the dashboard. It is not meant for couples.</p>
+<ul>
+  <li><strong>Saved on the phone</strong> — a copy of recent leads and calls, so the app works without a connection. It is removed when the staff member signs out.</li>
+  <li><strong>Face ID</strong> — optional, and handled by the iPhone. We never receive face data.</li>
+  <li><strong>Alerts</strong> — optional. If turned on, we store an alert address for that phone and send alerts through Expo and Apple. Alerts do not contain guest names or contact details. Staff can turn them off in the app at any time.</li>
+  <li><strong>Calendar</strong> — a tour is added to the phone's calendar only when the staff member asks.</li>
+</ul>
+<p>The app does not track you across other apps or websites, and it has no advertising. Staff can ask us to delete their login from the app's More screen or by emailing us.</p>
+
 <h2>6. How We Share Your Information</h2>
 <p>We share your information only in the following circumstances:</p>
 <ul>
   <li><strong>With the venue partner</strong> — the venue whose website you are using receives your contact information and event details to follow up on your inquiry and prepare for your tour. This sharing is necessary to provide the Service.</li>
   <li><strong>With wedding vendors</strong> — only if you explicitly opt in to vendor recommendations, your name, email, and phone number may be shared with the venue's trusted vendor partners. You can withdraw this consent at any time.</li>
-  <li><strong>Service providers (subprocessors)</strong> — we use third-party services to operate the platform, including cloud hosting (Supabase), email delivery (SendGrid), SMS delivery (Twilio), calendar integration (Google), payment processing (Stripe), and AI language model processing (OpenAI). These providers process data on our behalf and are bound by their own privacy policies.</li>
+  <li><strong>Service providers (subprocessors)</strong> — we use third-party services to operate the platform, including cloud hosting (Supabase), email delivery (SendGrid), SMS delivery (Twilio), calendar integration (Google), payment processing (Stripe), AI language model processing (Theta EdgeCloud and OpenAI), phone calls (Twilio and Retell AI), and mobile app alerts (Expo and Apple). These providers process data on our behalf and are bound by their own privacy policies.</li>
   <li><strong>Legal requirements</strong> — we may disclose information if required by law, regulation, or legal process.</li>
 </ul>
 <p>We never sell your personal information to third parties. <strong>Mobile information (phone number, SMS opt-in status) is never shared with third parties or affiliates for marketing purposes.</strong></p>
@@ -193,10 +210,13 @@ td{padding:10px 14px;border:1px solid var(--border);color:var(--text)}
 <ul>
   <li><strong>Supabase</strong> — database hosting (<a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a>)</li>
   <li><strong>SendGrid (Twilio)</strong> — email delivery (<a href="https://www.twilio.com/legal/privacy" target="_blank">Privacy Policy</a>)</li>
-  <li><strong>Twilio</strong> — SMS delivery (<a href="https://www.twilio.com/legal/privacy" target="_blank">Privacy Policy</a>)</li>
+  <li><strong>Twilio</strong> — SMS delivery and phone calls (<a href="https://www.twilio.com/legal/privacy" target="_blank">Privacy Policy</a>)</li>
   <li><strong>Google Calendar</strong> — tour scheduling (<a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>)</li>
   <li><strong>Stripe</strong> — payment processing (<a href="https://stripe.com/privacy" target="_blank">Privacy Policy</a>)</li>
   <li><strong>OpenAI</strong> — AI language model processing (<a href="https://openai.com/policies/privacy-policy" target="_blank">Privacy Policy</a>)</li>
+  <li><strong>Theta EdgeCloud</strong> — AI language model processing for the website chat</li>
+  <li><strong>Retell AI</strong> — AI phone calls, recordings, and transcripts (<a href="https://www.retellai.com/legal/privacy-policy" target="_blank">Privacy Policy</a>)</li>
+  <li><strong>Expo</strong> and <strong>Apple</strong> — alerts for the venue staff mobile app</li>
 </ul>
 <p>These services have their own privacy policies and data handling practices.</p>
 
